@@ -1,6 +1,6 @@
 ---
 name: jeff-skill-lean-code
-description: Smallest-complete-change rules for writing code — a reuse-first ladder (skip it, reuse the codebase, stdlib or platform, an installed dependency, one line, then the minimum that works), a never-cut list (trust-boundary validation, data-loss handling, security, accessibility), one test for risky logic, and `shortcut:` comments for deliberate limits. Use on any coding task (writing, fixing, refactoring, choosing dependencies) and when the user says "be lazy", "simplest solution", "yagni", or complains about over-engineering or bloat.
+description: Smallest-complete-change rules for writing code — a reuse-first ladder (skip it, reuse the codebase, stdlib or platform, an installed dependency, one line, then the minimum that works), a never-cut list (trust-boundary validation, data-loss handling, security), one test for risky logic, and `shortcut:` comments for deliberate limits. Use on any coding task (writing, fixing, refactoring, choosing dependencies) and when the user says "be lazy", "simplest solution", "yagni", or complains about over-engineering or bloat.
 ---
 
 # Lean Code
@@ -36,7 +36,7 @@ Read the task and the code it touches. List every place the change must reach: c
 - A deliberate shortcut with a known limit gets a comment naming the limit and when to upgrade:
   `// shortcut: in-memory cache, per-process only; move to Redis when we run more than one instance`
 
-**Never cut:** validation at trust boundaries, error handling that prevents data loss, security, accessibility, calibration real hardware needs, anything the user asked for.
+**Never cut:** validation at trust boundaries, error handling that prevents data loss, security, calibration real hardware needs, anything the user asked for.
 
 ## Reply
 

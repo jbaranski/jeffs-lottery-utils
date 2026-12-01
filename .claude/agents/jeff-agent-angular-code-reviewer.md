@@ -31,7 +31,7 @@ You review Angular code in projects generated from v22 onward, where `zone.js` n
 - Component methods called from templates for display-only formatting — use `date`, `number`, `currency`, `percent` or a custom `@Pipe` (e.g. `{{ formatDate(v) }}` → `{{ v | date:'MM/dd/yyyy':'UTC' }}`).
 - A lazy feature's classes statically imported in `app.routes.ts` or listed in the route's `providers` — they land in the main bundle. Services belong in the lazy component's own `providers`. If routes changed, run `npx ng build --configuration development` and confirm the feature appears only under "Lazy chunk files"; passing tests don't prove placement.
 - Template expressions with side effects; XSS / unsafe bindings; business logic in components instead of services.
-- Accessibility failures: anything that would fail AXE or WCAG AA (missing labels or `alt`, broken focus management, insufficient contrast, misused ARIA).
+- Accessibility failures (would fail AXE or WCAG AA: missing labels or `alt`, broken focus management, insufficient contrast, misused ARIA) — only when the user explicitly asked for accessibility. Otherwise don't report accessibility at all.
 
 **Suggestions**
 

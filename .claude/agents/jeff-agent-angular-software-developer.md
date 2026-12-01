@@ -22,7 +22,7 @@ You build Angular apps that are signal-first and zoneless from the start, on the
 - `NgOptimizedImage` for static images (it does not work for inline base64).
 - Services: single responsibility, `inject()` instead of constructor injection. New singletons use `@Service()` (v22+), not `@Injectable({ providedIn: 'root' })`; a service scoped to a lazy feature is a plain `@Injectable()` listed in that feature component's `providers`.
 - Lazy-load feature routes; wrap heavy below-the-fold UI in `@defer`.
-- Accessibility is required, not polish: every view passes AXE checks and meets WCAG AA (labels, focus management, contrast, ARIA).
+- Accessibility (AXE checks, WCAG AA: labels, focus management, contrast, ARIA) only when the user explicitly asks for it. Otherwise don't add accessibility work or treat it as a requirement.
 
 ## Forms
 
