@@ -11434,5 +11434,17 @@
     ],
     "yellow_ball": 6,
     "megaplier": "N/A"
+  },
+  {
+    "date": "12/18/2026",
+    "white_balls": [
+      17,
+      48,
+      50,
+      55,
+      70
+    ],
+    "yellow_ball": 13,
+    "megaplier": "N/A"
   }
 ]
