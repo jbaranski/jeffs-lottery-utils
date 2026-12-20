@@ -17362,5 +17362,17 @@
     ],
     "red_ball": 16,
     "power_play": "2X"
+  },
+  {
+    "date": "12/19/2026",
+    "white_balls": [
+      6,
+      50,
+      54,
+      58,
+      66
+    ],
+    "red_ball": 25,
+    "power_play": "2X"
   }
 ]
